@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.pid
+*.sqlite3
+
+# dbt / project artifacts
+target/
+dbt_packages/
+logs/
+
+# Local environment and secrets
+.env
+.env.*
+*.env
+.secrets
+
+# Data / notebooks / scratch
+*.ipynb_checkpoints/
+*.parquet
+*.csv
+*.xlsx
+*.xls
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+htmlcov/
+
+# Jinja / caches
+*.jinja
+
+# Optional: keep source data tracked if desired
+# data/
